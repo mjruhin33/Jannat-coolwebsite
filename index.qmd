@@ -6,11 +6,21 @@ about:
   image: img/profile.png
 ---
 
+
+![](img/myphoto.jpg){width=200px}
+
+Hi, I am Jannat. I study how environmental changes affect freshwater ecosystems. 
+
+
 :::{#me}
 
 ## Goals
 
+To become a freshwater ecologist. 
+
 ## Education
+
+University of New Hampshire
 
 ## Experience
 
